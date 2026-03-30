@@ -1,0 +1,16 @@
+# Chặn các folder tạm của Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+hc_output/
+greybox_tmp/
+
+# Chặn các file báo cáo và file phụ
+*.rpt
+*.summary
+*.bak
+*.orig
+*.jdi
+*.pin
+*.qws
